@@ -30,3 +30,5 @@ After switching back, verify:
 Invoke-WebRequest -UseBasicParsing "https://camps.youthchoruskc.org/api/health"
 Invoke-WebRequest -UseBasicParsing "https://camps.youthchoruskc.org/"
 ```
+
+While fallback is active, `/api/health` returns a static `fallback` response and `404.html` mirrors the homepage so deep registration links land on the outage page.
